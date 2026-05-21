@@ -10,6 +10,8 @@ from fastapi.responses import StreamingResponse
 from models import AnalyzeRequest
 from worker import run_agent_pipeline_worker
 
+import utils.transport
+import utils.session
 app = FastAPI(title="Nexus API Gateway", version="1.0.0")
 
 app.add_middleware(

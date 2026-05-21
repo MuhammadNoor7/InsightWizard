@@ -18,8 +18,6 @@ expo-env.d.ts
 .metro-health-check*
 
 # Environment secrets
-.env
-.env.local
 .env*.local
 *.pem
 *.jks
@@ -36,3 +34,4 @@ android/
 # System files
 .DS_Store
 Thumbs.db
+config.bat
